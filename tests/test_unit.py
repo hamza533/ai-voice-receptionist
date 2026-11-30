@@ -300,3 +300,15 @@ def test_secrets_round_trip_and_fail_closed() -> None:
     token = encrypt(a, "refresh-token")
     assert token != "refresh-token" and decrypt(a, token) == "refresh-token"
     assert decrypt(b, token) is None
+
+
+def test_database_url_accepts_hosted_postgres_urls() -> None:
+    from app.config import Settings
+
+    want = "postgresql+psycopg://u:p@db.example/app?sslmode=require"
+    for given in (
+        "postgres://u:p@db.example/app?sslmode=require",
+        "postgresql://u:p@db.example/app?sslmode=require",
+        want,
+    ):
+        assert Settings(database_url=given).database_url == want

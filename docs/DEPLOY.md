@@ -29,8 +29,8 @@ $b = New-Object byte[] 32; [Security.Cryptography.RandomNumberGenerator]::Create
 ## 1. Database (Neon)
 
 1. New project, region closest to your users.
-2. Copy the connection string and change the scheme to `postgresql+psycopg://`, keeping
-   `?sslmode=require`. This is `DATABASE_URL`.
+2. **Connect** → copy the connection string as shown (`postgresql://…?sslmode=require`; the app
+   picks the right driver itself). This is `DATABASE_URL`.
 
 ## 2. API (Render)
 

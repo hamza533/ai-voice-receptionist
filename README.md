@@ -6,7 +6,7 @@
 that answers by phone or website, books, moves and cancels appointments in Google Calendar,
 and hands off to a human when needed.**
 
-[Demo](#demo-and-hosting) · [Showcase video (86 s, with voiceover)](docs/images/showcase.mp4) · [Architecture](docs/architecture.md)
+[Demo](#demo-and-hosting) · [Showcase video (86 s, with voiceover)](docs/images/showcase.mp4) · [Architecture](docs/architecture.md) · [Case study](docs/case-study.md)
 
 Demo business: **Luma Hair Studio** (fictional), receptionist persona **Ava**.
 

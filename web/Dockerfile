@@ -19,6 +19,10 @@ RUN npx next build
 FROM ${NODE_IMAGE} AS runtime
 WORKDIR /app
 RUN apt-get update && apt-get upgrade -y --no-install-recommends && rm -rf /var/lib/apt/lists/*
+# The standalone server only needs `node`: remove the bundled npm/npx (and their dependencies,
+# which the image scan flags) from the runtime image.
+RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack \
+    /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack
 ENV NODE_ENV=production NEXT_TELEMETRY_DISABLED=1 PORT=3000 HOSTNAME=0.0.0.0
 RUN groupadd --system app && useradd --system --gid app app
 COPY --from=build /app/public ./public

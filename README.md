@@ -6,7 +6,7 @@
 that answers by phone or website, books, moves and cancels appointments in Google Calendar,
 and hands off to a human when needed.**
 
-[Live demo](#live-demo) · [Showcase video (86 s, with voiceover)](docs/images/showcase.mp4) · [Architecture](docs/architecture.md)
+[Demo](#demo-and-hosting) · [Showcase video (86 s, with voiceover)](docs/images/showcase.mp4) · [Architecture](docs/architecture.md)
 
 Demo business: **Luma Hair Studio** (fictional), receptionist persona **Ava**.
 
@@ -181,9 +181,11 @@ Per-call model cost is measured per call (tokens → estimated USD) and shown in
   redaction in tool logs, transcript retention purge, no raw audio stored, Dependabot, CodeQL
   and Trivy image scanning.
 
-## Live demo
+## Demo and hosting
 
-The public demo runs with `DEMO_MODE=true` (3-minute calls, 20 calls/day cap, nightly calendar
+There is no public deployment yet: the showcase video shows Receptly working, and [Quick start](#quick-start) runs it locally.
+
+The planned public demo runs with `DEMO_MODE=true` (3-minute calls, 20 calls/day cap, nightly calendar
 reset, no deletes): dashboard on Vercel, API on Render (`render.yaml`), Postgres on Neon, agent
 on LiveKit Cloud. Deploying it needs the project owner's accounts and keys; follow
 [docs/DEPLOY.md](docs/DEPLOY.md), a step-by-step go-live checklist (about 45 minutes).

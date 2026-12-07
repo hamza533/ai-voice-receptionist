@@ -126,6 +126,8 @@ jobs:
           tags: ai-voice-receptionist-${{ matrix.name }}:ci
           cache-from: type=gha,scope=${{ matrix.name }}
           cache-to: type=gha,mode=max,scope=${{ matrix.name }}
+          # Rebuild the final stage every time so OS security updates aren't served from a stale cache.
+          no-cache-filters: ${{ matrix.target }}
       - name: Scan image (fail on fixable critical vulnerabilities)
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:

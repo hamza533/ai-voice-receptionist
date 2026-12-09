@@ -45,5 +45,5 @@ showcase/out/
 showcase/public/music.wav
 showcase/public/shots/
 
-# Portfolio package (built locally from showcase/; large binaries)
-portfolio/
+# Portfolio: the unzipped folder is committed; the zip is a local download copy
+portfolio/*.zip

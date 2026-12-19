@@ -79,3 +79,20 @@ Expected: `/ready` → `{"status":"ready"...}`; dashboard shows seeded Luma Hair
   switched to gemini-3.1-flash-live-preview. Added scripts/voice_test.
 - 2026-11-22 – Claude Code – Built the whole MVP: API, agent, dashboard from Stitch design,
   tests, eval, CI/CD, Render + Azure Bicep, docs. Published to GitHub.
+
+## Open items and known limits
+
+Moved out of the public README and case study on 2026-12-19, so those stay focused on what the project does and has proven. Keep this list current; it is for development, not for readers of the README.
+
+### From README: Limitations & next steps
+
+- Single business per deployment (multi-tenant is out of scope).
+- Google Calendar only; Outlook / Microsoft 365 is the natural next integration.
+- Texts need a Twilio account (paid per message); without one, texts are listed but not sent.
+- Call recordings are off by design; can be enabled with consent and retention rules (Blob
+  container is provisioned).
+- Large knowledge bases would plug in a retrieval tool instead of FAQ matching.
+
+### From docs/case-study.md: Limits and next steps
+
+Not deployed publicly yet; one business per deployment; Google Calendar only (Microsoft 365 is next); call recordings are off by design.

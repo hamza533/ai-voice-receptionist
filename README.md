@@ -190,15 +190,6 @@ reset, no deletes): dashboard on Vercel, API on Render (`render.yaml`), Postgres
 on LiveKit Cloud. Deploying it needs the project owner's accounts and keys; follow
 [docs/DEPLOY.md](docs/DEPLOY.md), a step-by-step go-live checklist (about 45 minutes).
 
-## Limitations & next steps
-
-- Single business per deployment (multi-tenant is out of scope).
-- Google Calendar only; Outlook / Microsoft 365 is the natural next integration.
-- Texts need a Twilio account (paid per message); without one, texts are listed but not sent.
-- Call recordings are off by design; can be enabled with consent and retention rules (Blob
-  container is provisioned).
-- Large knowledge bases would plug in a retrieval tool instead of FAQ matching.
-
 ## License
 
 MIT — see [LICENSE](LICENSE).

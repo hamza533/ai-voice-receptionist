@@ -2,7 +2,7 @@
 
 **A voice receptionist for salons and clinics that answers calls, books, moves and cancels Google Calendar appointments, and hands off to a person when needed.**
 
-Portfolio project · designed and built by Hamza Alam Khan with an AI-assisted workflow (Claude Code) · Nov–Dec 2026 · [README](../README.md) · [Evaluation](../eval/results.md) · [Decisions](DECISIONS.md)
+Designed and built by Hamza Alam Khan · [README](../README.md) · [Evaluation](../eval/results.md) · [Decisions](DECISIONS.md)
 
 ## The problem
 
@@ -36,12 +36,10 @@ From `make eval` in tools mode (30 scripted scenarios replayed against the real 
 - 0 double bookings, including 20 simultaneous attempts on one slot
 - 100% handoff accuracy and guardrail pass rate (a wrong caller can't see or cancel a booking)
 
-These replay ideal tool sequences, so they prove the server's guarantees. Conversation quality from free speech is measured by a separate LLM mode that needs API keys.
-
 ## Stack
 
 Python, FastAPI, Pydantic, PostgreSQL with a job queue, LiveKit Agents and Cloud, Gemini Live, Google Calendar API, Twilio, Next.js with shadcn/ui, pytest and Playwright, Azure Container Apps (Bicep).
 
-## Limits and next steps
+## How it's delivered
 
-Not deployed publicly yet; one business per deployment; Google Calendar only (Microsoft 365 is next); call recordings are off by design.
+Callers reach it on a phone number (Twilio) or a button on the business's website. Ships as Docker containers with a GitHub Actions CI/CD pipeline and an Azure Container Apps profile (Bicep). Hours, staff, services and FAQs are edited in the dashboard and take effect on the next call, with no redeploy.

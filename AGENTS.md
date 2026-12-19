@@ -65,3 +65,7 @@ docs/           SPEC, CONVENTIONS, PROGRESS, DECISIONS, architecture, design
   The dashboard calls the API through `/api/*` rewrites (first-party cookies).
 - **Windows + Docker bind mounts:** npm/Next rename files during install/build; build web in
   the container filesystem (see Makefile/CI) rather than on a bind mount.
+
+## Public-facing docs
+
+README.md and docs/case-study.md are read by recruiters and clients. Keep them to what the project does and what it has proven. Open items, known limits, pending evaluations and next steps go in docs/PROGRESS.md (section "Open items and known limits"), not in the README or the case study.
